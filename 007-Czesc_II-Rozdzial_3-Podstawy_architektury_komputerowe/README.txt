@@ -1,5 +1,13 @@
 Mini-emulator maszyny wirtualnej opisanej w książce "Zrozumieć Programowanie".
 
+Użycie:
+
+```shell
+$ nasm -f bin -o hello.bin hello.nasm
+$ python3 vm.py hello.bin
+Hello World
+```
+
 Wersja 1.1
 - Wsparcie dla Python3
 
